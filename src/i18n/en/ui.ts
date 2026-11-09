@@ -976,6 +976,7 @@ const text: Record<string, string> = {
   // ── 법무·확률표 머리 ──
   '개인정보 처리방침': 'Privacy Policy',
   '2026년 10월 28일': 'October 28, 2026',
+  '시행일 2026년 11월 9일': 'Effective November 9, 2026',
   '2026년 10월 기준 · 코드와 같은 수치':
     'As of October 2026 · same numbers as the code',
   // ── 공지 1.6.0 ──
