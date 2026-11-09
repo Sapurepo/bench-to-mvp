@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import type { HallEntry } from '../engine/save'
 import type { GameState } from '../engine/types'
 import { HallBoard } from './hallBoard'
-import { tr } from '../i18n'
+import { getLang, tr } from '../i18n'
 import { useFrame } from './frame'
 import { MilestoneScene } from './milestoneScene'
 import { DEFAULT_LOOK } from './sprite'
@@ -31,6 +31,16 @@ const MILESTONES: { label: string; caption: string }[] = [
   },
 ]
 const STEP_MS = 3200
+// 쿠팡 파트너스 상품 배너. 페이지를 열 때 하나만 골라 화면이 다시 그려져도 iframe 이 새로 불러와지지 않게 한다
+const PARTNER_ADS = [
+  'https://coupa.ng/cqOgbj',
+  'https://coupa.ng/cqOAWk',
+  'https://coupa.ng/cqOBSV',
+  'https://coupa.ng/cqOB0b',
+  'https://coupa.ng/cqOB3M',
+  'https://coupa.ng/cqOB4O',
+]
+const PARTNER_AD = PARTNER_ADS[Math.floor(Math.random() * PARTNER_ADS.length)]
 const TYPE_MS = 70
 
 const reducedMotion = () =>
@@ -133,6 +143,31 @@ export function LandingScreen({
       </section>
 
       <HallBoard mine={hall} onOpenRanking={onOpenRanking} />
+
+      {/* 쿠팡은 한국 서비스라 한국어에서만 보여준다. 고지문은 배너 바로 옆에 둔다 */}
+      {getLang() === 'ko' && (
+        <aside className="panel partner-ad">
+          <iframe
+            src={PARTNER_AD}
+            title="쿠팡 파트너스 광고"
+            width={120}
+            height={240}
+            scrolling="no"
+            loading="lazy"
+            referrerPolicy="unsafe-url"
+            style={{ border: 0 }}
+          />
+          <div>
+            <p className="eyebrow">광고</p>
+            <h2>코트 밖 광고판</h2>
+            <p className="muted">무료 게임의 서버비에 보태고 있어요.</p>
+            <small className="muted">
+              이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의
+              수수료를 제공받습니다.
+            </small>
+          </div>
+        </aside>
+      )}
 
       <div className="cta">
         {state && (

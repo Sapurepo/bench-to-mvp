@@ -4992,6 +4992,17 @@ button.spot:hover {
   border-top: 3px solid var(--line);
 }
 
+.partner-ad {
+  grid-template-columns: 120px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.partner-ad > div {
+  display: grid;
+  gap: 8px;
+}
+
 /* ── 선수 생성: 로스터 ───────────────────── */
 
 .create header {
