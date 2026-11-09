@@ -18,7 +18,7 @@ pnpm lint && pnpm typecheck && pnpm format
   - `season.ts` 무대별 시즌·플레이오프·수상, `events.ts` 오프시즌 선택지(진학·드래프트·FA·NBA 도전·은퇴)
   - `game.ts` 공개 API(`newGame`/`advanceSeason`/`resolveEvent`), `save.ts` 로컬 저장·파일 내보내기
 - `src/data/` — 학교·구단(실명), 리그 보정 수치
-- `public/logos/` — KBL·NBA 리그 및 구단 로고. 권리는 각 권리자에게 있으며 비상업 팬 프로젝트 용도로만 쓴다
+- `public/logos/` — KBL·NBA 리그 및 구단 로고. 권리는 각 권리자에게 있으며, 서비스는 권리자와 제휴하거나 후원을 받지 않는다
 - `src/ui/` — React 화면
   - `landingScreen.tsx` 랜딩(소개·마일스톤·명예의 전당·시작 CTA), `createScreen.tsx` 선수 생성 4단계(아바타 → 기본 정보 → 스카우팅 리포트 → 집중 능력치)
   - `mainScreen.tsx` 시즌 진행(전체 화면 로딩)·주요 경기 하이라이트 팝업·중계·시즌 베스트(리그 퍼스트~서드 팀)·기록, `trainingPanel.tsx` 시즌 전 훈련(슈팅·패스·드리블 미니게임, 종류별 오프시즌 1회)
