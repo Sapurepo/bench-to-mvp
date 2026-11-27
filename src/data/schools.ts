@@ -23,7 +23,8 @@ export const HIGH_SCHOOLS: School[] = [
   { id: 'jeonju', name: '전주고', region: '전북', strength: 47 },
   { id: 'daejeon', name: '대전고', region: '대전', strength: 47 },
   { id: 'masan', name: '마산고', region: '경남', strength: 48 },
-  { id: 'yangjeong', name: '양정고', region: '부산', strength: 48 },
+  { id: 'yangjeong', name: '양정고', region: '서울', strength: 48 },
+  { id: 'busanjungang', name: '부산중앙고', region: '부산', strength: 48 },
   { id: 'gwangshin', name: '광신방송예술고', region: '서울', strength: 46 },
 ]
 

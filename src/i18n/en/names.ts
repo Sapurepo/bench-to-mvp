@@ -60,6 +60,7 @@ const text: Record<string, string> = {
   대전고: 'Daejeon HS',
   마산고: 'Masan HS',
   양정고: 'Yangjeong HS',
+  부산중앙고: 'Busan Jungang HS',
   광신방송예술고: 'Kwangshin HS',
   // 대학
   고려대: 'Korea Univ.',
