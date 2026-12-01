@@ -18,8 +18,6 @@ export interface LegalDoc {
 
 export const EFFECTIVE_DATE = '2026년 10월 28일'
 export const CONTACT_EMAIL = 'igmyhuyun@gmail.com'
-// 푸터에 표기하는 후원 계좌 (토스뱅크)
-export const DONATE_ACCOUNT = '1000-3880-4125'
 
 export const PRIVACY: LegalDoc = {
   title: '개인정보 처리방침',
