@@ -9,11 +9,6 @@ export interface Release {
 
 export const CHANGELOG: Release[] = [
   {
-    version: '1.6.1',
-    date: '2026-12-01',
-    items: ['서버비 후원 계좌와 광고 문의 안내를 2주 동안 잠시 내려요.'],
-  },
-  {
     version: '1.6.0',
     date: '2026-11-06',
     items: [
