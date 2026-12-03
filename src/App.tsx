@@ -1,7 +1,13 @@
 import { type MouseEvent, useEffect, useRef, useState } from 'react'
 import { loadGame, loadHall, recordHall, saveGame } from './engine/save'
 import type { GameState } from './engine/types'
-import { CONTACT_EMAIL, type LegalDoc, PRIVACY, TERMS } from './data/legal'
+import {
+  CONTACT_EMAIL,
+  DONATE_ACCOUNT,
+  type LegalDoc,
+  PRIVACY,
+  TERMS,
+} from './data/legal'
 import { CHANGELOG, CHANGELOG_DOC, SEEN_VERSION_KEY } from './data/changelog'
 import { GUIDE } from './data/guide'
 import { ODDS } from './data/odds'
@@ -128,6 +134,11 @@ export default function App() {
           <div className="brand">
             <b>{tr('벤치에서 파엠까지')}</b>
             <small className="muted">{tr('나만의 농구 인생')}</small>
+            <p className="donate">
+              {tr('서버비 후원하기: 토스뱅크 {account}', {
+                account: DONATE_ACCOUNT,
+              })}
+            </p>
           </div>
         )}
         {screen === 'landing' && (
@@ -264,11 +275,10 @@ export default function App() {
                 </a>
               )}
             </div>
-            <div className="row build">
-              Contact
-              <a href="tel:07080800820">T. 070-8080-0820</a>
-              <a href="mailto:contact@plock.co.kr">E. contact@plock.co.kr</a>
-            </div>
+            <span>
+              {tr('광고 문의:')}{' '}
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            </span>
             <small>
               {tr(
                 '© 2026 imhyun. 학교, 구단, 대회 명칭과 로고에 대한 권리는 각 권리자에게 있으며, 서비스는 해당 권리자와 제휴하거나 후원을 받지 않습니다.',

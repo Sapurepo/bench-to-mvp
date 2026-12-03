@@ -19,8 +19,11 @@ const text: Record<string, string> = {
   문의하기: 'Contact',
   인스타그램: 'Instagram',
   '피드백 보내기': 'Send feedback',
+  '광고 문의:': 'Ads:',
   '© 2026 imhyun. 학교, 구단, 대회 명칭과 로고에 대한 권리는 각 권리자에게 있으며, 서비스는 해당 권리자와 제휴하거나 후원을 받지 않습니다.':
     '© 2026 imhyun. School, team and tournament names and logos belong to their respective owners. This service is not affiliated with or endorsed by them.',
+  '서버비 후원하기: 토스뱅크 {account}':
+    'Support server costs: Toss Bank {account}',
   '현재 커리어를 끝내고 새로 시작할까요?':
     'End the current career and start over?',
   게임: 'Game',
@@ -976,9 +979,6 @@ const text: Record<string, string> = {
   '시행일 2026년 11월 9일': 'Effective November 9, 2026',
   '2026년 10월 기준 · 코드와 같은 수치':
     'As of October 2026 · same numbers as the code',
-  // ── 공지 1.6.1 ──
-  '서버비 후원 계좌와 광고 문의 안내를 2주 동안 잠시 내려요.':
-    'The server-cost donation account and the ad inquiry line are taken down for two weeks.',
   // ── 공지 1.6.0 ──
   '선수 만들기의 아바타 단계가 새로워졌어요. 기본 캐릭터를 고른 뒤 피부·헤어·머리색·눈·눈썹·귀·입·장식을 부위별로 바꾸고, 랜덤으로 뽑거나 되돌릴 수 있어요. 귀 장식에 피어싱이 생겼고, 상점 아이템은 구매 후 착용할 수 있어요.':
     'The avatar step of player creation is new. Pick a base character, then change skin, hairstyle, hair color, eyes, eyebrows, ears, mouth and accessories part by part, with Random and Undo. Earrings are a new ear accessory, and shop items can be worn after you buy them.',
